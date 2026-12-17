@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MoiricDev/.github/main/profile/assets/moiricdev-logo.jpg" alt="MoiricDev — The Moiric Loom" width="160" />
-</p>
-
 # MoiricDev — *The Moiric Loom*
 
 **MoiricDev** builds sovereign, hardware-sympathetic intelligence, storage, and host-convergence systems in pure `#![no_std]`-first Rust.
